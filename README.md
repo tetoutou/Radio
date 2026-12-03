@@ -25,8 +25,8 @@ Une application Android moderne (Kotlin, Jetpack Compose, Material 3) pour écou
 ## Récupérer l'APK
 
 Chaque envoi de code sur GitHub déclenche la compilation via GitHub Actions (`.github/workflows/android.yml`).
-Dans l'onglet **Actions** du dépôt, ouvrez la dernière exécution de « Build APK » et téléchargez l'artefact **ondes-apk**.
-Installez ensuite l'APK sur votre téléphone (autorisez l'installation depuis des sources inconnues).
+Le plus simple : sur la page du dépôt, cliquez sur **Releases** (colonne de droite, ou en bas de page sur mobile), puis sur **Ondes.apk**.
+Elle est aussi disponible dans l'onglet **Actions**, artefact **ondes-apk**. Autorisez ensuite l'installation depuis des sources inconnues sur le téléphone.
 
 ## Compiler soi-même
 
